@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">HTZzz</string>
-    <string name="hero_eyebrow">AVATAR STUDIO</string>
-    <string name="hero_title">Garena Avatar</string>
-    <string name="hero_subtitle">Đổi ảnh đại diện Garena. Gọn nhẹ, không cần cài thêm gì.</string>
+    <string name="hero_eyebrow">hoang tung zz </string>
+    <string name="hero_title">htzz avatar</string>
+    <string name="hero_subtitle">Đổi ảnh đại diện Garena siêu nét.</string>
     <string name="hero_avatar_description">Ảnh đại diện của ứng dụng</string>
 
     <string name="section_avatar">Ảnh đại diện</string>
